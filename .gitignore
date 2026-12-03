@@ -4,3 +4,11 @@
 /temp_uploads
 /test_yanmar_6ly3.txt
 /YANMAR-WORKSHOP-MANUAL-6LY3-ETP-STP-UTP.pdf
+/doc.md.venv/
+venv/
+__pycache__/
+chroma_db/
+extracted_data/
+temp_uploads/
+*.pdf
+.DS_Store
