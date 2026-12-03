@@ -1,0 +1,8 @@
+Yanmar 6LY3 Series (6LY3-ETP / STP / UTP) - Test Extract
+
+- Cylinders / Displacement: 6 cylinders, 5.813 L
+- Idling speed: Low 700 +/- 25 min-1 | High 3500 +/- 25 min-1
+- Lube oil: SAE 15W40 (API CD+, TBN >= 9), total capacity 18.8 L
+- Coolant: Soft water + 30% to 60% LLC (28 L engine + 1.5 L recovery tank)
+- Thermostat: Opens at 69-73 deg C, full lift >= 10 mm at 85 deg C
+- DTCs to check: P0115 (Water Temperature Sensor), P0522 (Lube Oil Pressure Too Low)
