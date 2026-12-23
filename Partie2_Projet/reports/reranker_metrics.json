@@ -1,0 +1,29 @@
+{
+  "sans_reranker": {
+    "label": "Sans reranker (Baseline BM25)",
+    "model_detail": "Sans reranker (RRF uniquement)",
+    "num_queries": 175,
+    "nDCG@5": 0.3943,
+    "MRR@10": 0.3704,
+    "Recall@5": 0.4971,
+    "avg_latency_ms": 0.0
+  },
+  "reranker_initial": {
+    "label": "Reranker initial (zéro-shot)",
+    "model_detail": "Reranker initial (cross-encoder/ms-marco-MiniLM-L-6-v2)",
+    "num_queries": 175,
+    "nDCG@5": 0.3677,
+    "MRR@10": 0.3573,
+    "Recall@5": 0.4914,
+    "avg_latency_ms": 172.04
+  },
+  "reranker_adapte": {
+    "label": "Reranker adapté (fine-tuné Yanmar)",
+    "model_detail": "Reranker adapté (reranker_yanmar_v1)",
+    "num_queries": 175,
+    "nDCG@5": 0.5413,
+    "MRR@10": 0.5509,
+    "Recall@5": 0.6343,
+    "avg_latency_ms": 154.91
+  }
+}

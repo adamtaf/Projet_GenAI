@@ -1,0 +1,25 @@
+{
+  "version": "v1",
+  "base_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "device": "cpu",
+  "epochs": 2,
+  "batch_size": 16,
+  "learning_rate": 2e-05,
+  "train_pairs": 3138,
+  "val_pairs": 537,
+  "best_val_acc": 0.7989,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4716,
+      "val_acc": 0.7989
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.32,
+      "val_acc": 0.7933
+    }
+  ],
+  "output_dir": "./models/reranker_yanmar_v1",
+  "trained_at_utc": "2026-12-17T17:07:15.314276+00:00"
+}

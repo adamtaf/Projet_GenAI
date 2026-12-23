@@ -1,0 +1,17 @@
+{
+  "total_examples": 1400,
+  "within_target_800_1500": true,
+  "train_count": 1046,
+  "val_count": 179,
+  "test_count": 175,
+  "unique_pages": 350,
+  "categories": {
+    "procedure": 207,
+    "domain_fr": 464,
+    "specification": 137,
+    "section_topic": 530,
+    "dtc_en": 32,
+    "dtc": 30
+  },
+  "output_dir": "./data/reranker_dataset"
+}
